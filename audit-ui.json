@@ -1,0 +1,667 @@
+{
+  "checks": [
+    {
+      "check": "本地文件直接打开",
+      "passed": true,
+      "detail": "四类目，无需服务或联网"
+    },
+    {
+      "check": "人民币标签与金额",
+      "passed": true,
+      "detail": "总览四卡片统一人民币"
+    },
+    {
+      "check": "最近TikTok区间",
+      "passed": true,
+      "detail": "最近区间739400元，不使用六区间合计"
+    },
+    {
+      "check": "页面无横向溢出 all/all/overview",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/all/category",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "结构表有效 all/all/0",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 all/all/1",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 all/all/2",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 all/all/3",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 all/all/4",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 all/all/5",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 all/all/6",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "页面无横向溢出 all/all/products",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/all/rankings",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/all/data",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/meli-baby/overview",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/meli-baby/category",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "结构表有效 all/meli-baby/0",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 all/meli-baby/1",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 all/meli-baby/2",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 all/meli-baby/3",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 all/meli-baby/4",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 all/meli-baby/5",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 all/meli-baby/6",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "页面无横向溢出 all/meli-baby/products",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/meli-baby/rankings",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/meli-baby/data",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/shopee-boy/overview",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/shopee-boy/category",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "结构表有效 all/shopee-boy/0",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 all/shopee-boy/1",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "页面无横向溢出 all/shopee-boy/products",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/shopee-boy/rankings",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/shopee-boy/data",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/shopee-girl/overview",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/shopee-girl/category",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "结构表有效 all/shopee-girl/0",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 all/shopee-girl/1",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "页面无横向溢出 all/shopee-girl/products",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/shopee-girl/rankings",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/shopee-girl/data",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/tiktok-baby/overview",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/tiktok-baby/category",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "结构表有效 all/tiktok-baby/0",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "页面无横向溢出 all/tiktok-baby/products",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/tiktok-baby/rankings",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 all/tiktok-baby/data",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 meli/all/overview",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 meli/all/category",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "结构表有效 meli/all/0",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 meli/all/1",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 meli/all/2",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 meli/all/3",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 meli/all/4",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 meli/all/5",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 meli/all/6",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "页面无横向溢出 meli/all/products",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 meli/all/rankings",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 meli/all/data",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 meli/meli-baby/overview",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 meli/meli-baby/category",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "结构表有效 meli/meli-baby/0",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 meli/meli-baby/1",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 meli/meli-baby/2",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 meli/meli-baby/3",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 meli/meli-baby/4",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 meli/meli-baby/5",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 meli/meli-baby/6",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "页面无横向溢出 meli/meli-baby/products",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 meli/meli-baby/rankings",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 meli/meli-baby/data",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 shopee/all/overview",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 shopee/all/category",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "结构表有效 shopee/all/0",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 shopee/all/1",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "页面无横向溢出 shopee/all/products",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 shopee/all/rankings",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 shopee/all/data",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 shopee/shopee-boy/overview",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 shopee/shopee-boy/category",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "结构表有效 shopee/shopee-boy/0",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 shopee/shopee-boy/1",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "页面无横向溢出 shopee/shopee-boy/products",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 shopee/shopee-boy/rankings",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 shopee/shopee-boy/data",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 shopee/shopee-girl/overview",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 shopee/shopee-girl/category",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "结构表有效 shopee/shopee-girl/0",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "结构表有效 shopee/shopee-girl/1",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "页面无横向溢出 shopee/shopee-girl/products",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 shopee/shopee-girl/rankings",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 shopee/shopee-girl/data",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 tiktok/all/overview",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 tiktok/all/category",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "结构表有效 tiktok/all/0",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "页面无横向溢出 tiktok/all/products",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 tiktok/all/rankings",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 tiktok/all/data",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 tiktok/tiktok-baby/overview",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 tiktok/tiktok-baby/category",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "结构表有效 tiktok/tiktok-baby/0",
+      "passed": true,
+      "detail": "金额、比例与比值分别格式化"
+    },
+    {
+      "check": "页面无横向溢出 tiktok/tiktok-baby/products",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 tiktok/tiktok-baby/rankings",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "页面无横向溢出 tiktok/tiktok-baby/data",
+      "passed": true,
+      "detail": "桌面1440px；表格可局部横向滚动"
+    },
+    {
+      "check": "全页面筛选组合渲染",
+      "passed": true,
+      "detail": "60个页面组合，41个结构表交互"
+    },
+    {
+      "check": "Shopee商品数",
+      "passed": true,
+      "detail": "平台筛选950条"
+    },
+    {
+      "check": "精确ID搜索",
+      "passed": true,
+      "detail": "唯一商品命中"
+    },
+    {
+      "check": "详情原币追溯",
+      "passed": true,
+      "detail": "人民币主指标、原币明细和换算说明"
+    },
+    {
+      "check": "主图尺寸",
+      "passed": true,
+      "detail": "实际图片90×90像素"
+    },
+    {
+      "check": "Esc关闭详情",
+      "passed": true,
+      "detail": "键盘交互"
+    },
+    {
+      "check": "人民币价格筛选",
+      "passed": true,
+      "detail": "价格30—40元，使用换算后数值"
+    },
+    {
+      "check": "CSV人民币与原币列",
+      "passed": true,
+      "detail": "当前筛选导出含人民币金额、原币及汇率"
+    },
+    {
+      "check": "商品分页",
+      "passed": true,
+      "detail": "950条每页25，第二页状态正确"
+    },
+    {
+      "check": "初筛18条",
+      "passed": true,
+      "detail": "calça不再误匹配calçado/calçar"
+    },
+    {
+      "check": "店铺趋势单位",
+      "passed": true,
+      "detail": "非金额指标无人民币符号"
+    },
+    {
+      "check": "未结束月份切换",
+      "passed": true,
+      "detail": "默认排除2026年11月，勾选才加入"
+    },
+    {
+      "check": "集中度百分比",
+      "passed": true,
+      "detail": "0.294显示29.40%，不再显示为0"
+    },
+    {
+      "check": "类目切换一致",
+      "passed": true,
+      "detail": "主筛选与分析对象同步"
+    },
+    {
+      "check": "仓储下钻实际匹配",
+      "passed": true,
+      "detail": "英文物流代码正确归入本土店自发货598件样本"
+    },
+    {
+      "check": "切换平台清除旧下钻",
+      "passed": true,
+      "detail": "旧仓储筛选不污染Shopee"
+    },
+    {
+      "check": "价格带下钻",
+      "passed": true,
+      "detail": "人民币上下界与下钻面包屑一致"
+    },
+    {
+      "check": "清除价格下钻",
+      "passed": true,
+      "detail": "恢复本类目1000件样本"
+    },
+    {
+      "check": "日期标签不重叠",
+      "passed": true,
+      "detail": "1440px趋势日期标签边界逐一比较"
+    },
+    {
+      "check": "历史点下钻",
+      "passed": true,
+      "detail": "不把当前商品快照伪装成历史榜"
+    },
+    {
+      "check": "TikTok渠道区间选择",
+      "passed": true,
+      "detail": "六个连续30天区间"
+    },
+    {
+      "check": "渠道与期间同步",
+      "passed": true,
+      "detail": "成交渠道使用所选区间"
+    },
+    {
+      "check": "区间榜单下钻",
+      "passed": true,
+      "detail": "同一期间Top10贡献百分比分母单独计算"
+    },
+    {
+      "check": "TikTok全量主图浏览器加载",
+      "passed": true,
+      "detail": "99张图片实际解码加载，均90×90"
+    },
+    {
+      "check": "TikTok榜单显示主图",
+      "passed": true,
+      "detail": "仅为唯一匹配的同名商品显示主图"
+    },
+    {
+      "check": "移动端五页面布局",
+      "passed": true,
+      "detail": "390px宽度，无整页横向溢出，表格局部滚动"
+    },
+    {
+      "check": "移动导航可打开",
+      "passed": true,
+      "detail": "菜单切换"
+    },
+    {
+      "check": "浏览器运行错误",
+      "passed": true,
+      "detail": "测试全程无未捕获JavaScript错误"
+    }
+  ],
+  "errors": [],
+  "total": 132,
+  "passed": 132
+}

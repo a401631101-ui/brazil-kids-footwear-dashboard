@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-26",
+  "checks": [
+    {
+      "check": "来源文件完整性",
+      "passed": true,
+      "detail": "7份原Excel与数据生成时SHA-256一致"
+    },
+    {
+      "check": "记录数量与唯一键",
+      "passed": true,
+      "detail": "2050条商品；唯一键按平台+商品ID"
+    },
+    {
+      "check": "人民币统一标签",
+      "passed": true,
+      "detail": "四类目、2050商品、1000榜单记录"
+    },
+    {
+      "check": "全量商品price换算",
+      "passed": true,
+      "detail": "BRL只换算一次；CNY不变；空值保留"
+    },
+    {
+      "check": "全量商品revenue换算",
+      "passed": true,
+      "detail": "BRL只换算一次；CNY不变；空值保留"
+    },
+    {
+      "check": "榜单全量金额换算",
+      "passed": true,
+      "detail": "1000条记录的原币金额均可追溯"
+    },
+    {
+      "check": "类目全量指标与趋势换算",
+      "passed": true,
+      "detail": "类目金额、均价和全部趋势点；销量不受换算影响"
+    },
+    {
+      "check": "TikTok六区间连续无重叠",
+      "passed": true,
+      "detail": "2026-05-29—11-24，6×30天"
+    },
+    {
+      "check": "最近区间不包含合计行",
+      "passed": true,
+      "detail": "最近区间成交额739400元、445家店铺"
+    },
+    {
+      "check": "Shopee30点日期及来源差异披露",
+      "passed": true,
+      "detail": "男童末点一致；女童源表0.02BRL差异已保留披露，不改写原始值"
+    },
+    {
+      "check": "美客多未结束月份",
+      "passed": true,
+      "detail": "2026年11月默认排除；总览与趋势共用同一规则"
+    },
+    {
+      "check": "币种结构表字段及行单位",
+      "passed": true,
+      "detail": "主表结构字段和竞争指标行单位不再混用BRL；原始模块保留原币"
+    },
+    {
+      "check": "竞争指标行金额换算",
+      "passed": true,
+      "detail": "源表35.4 BRL换算为39.65元，行标题与数值均换算"
+    },
+    {
+      "check": "美客多店铺数量来源",
+      "passed": true,
+      "detail": "从竞争与新品表店铺总数读取，未使用活跃店铺1308冒充总数"
+    },
+    {
+      "check": "950张图片及原始对应",
+      "passed": true,
+      "detail": "逐图与Excel锚点字节比对，文件像素均90×90"
+    },
+    {
+      "check": "全部主图像素与路径",
+      "passed": true,
+      "detail": "美客多1000、Shopee950、TikTok99；均本地90×90，1条缺失明确保留"
+    },
+    {
+      "check": "补图商品ID追溯",
+      "passed": true,
+      "detail": "1099张新增图片按平台+商品ID关联，保留原始URL和来源"
+    },
+    {
+      "check": "葡语初筛完整单词匹配",
+      "passed": true,
+      "detail": "修复calça误匹配calçado/calçar；待核对18条，非最终人工判断"
+    },
+    {
+      "check": "源工作表范围",
+      "passed": true,
+      "detail": "类目及1000榜单来源可追溯；不宣称覆盖市场全量"
+    },
+    {
+      "check": "全量数值有效",
+      "passed": true,
+      "detail": "无NaN/Infinity；缺失值未填零"
+    }
+  ],
+  "passed": 20,
+  "total": 20,
+  "limitations": [
+    "来源数据本身的分类准确性不能由看板证明；TikTok18条待人工核对。",
+    "固定研究汇率非实时或各历史月结算汇率。",
+    "榜单重复保留并标注；平台范围和周期不同，仍不能合计市场总额。",
+    "只审计本地Excel一致性，未重新向平台验证历史数据。"
+  ]
+}
